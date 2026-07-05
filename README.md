@@ -155,7 +155,7 @@ git clone https://github.com/manireddy4/customer-behavior-retention-analytics.gi
 ### Navigate to Project Folder
 
 ```bash
-cd customer-behavior-intelligence-retention-analytics
+cd customer-behavior-retention-analytics
 ```
 
 ### Install Dependencies
