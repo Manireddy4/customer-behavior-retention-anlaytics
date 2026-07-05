@@ -1,12 +1,8 @@
 # 📊 Customer Behavior Intelligence & Retention Analytics
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
-![Streamlit](https://img.shields.io/badge/Streamlit-Web_App-red)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-Machine_Learning-orange)
 ![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
-
-👉 **Live Application:** [Open Streamlit App] (https://customer-behavior-intelligence-retention-analytics-jrezdub7guf.streamlit.app)
-
 ---
 
 Customer retention is one of the most important business challenges for subscription-based organizations. Predicting customer churn allows businesses to identify at-risk customers early and implement proactive retention strategies.
@@ -153,7 +149,7 @@ The application provides:
 ### Clone Repository
 
 ```bash
-git clone https://github.com/mahithareddymankala/customer-behavior-intelligence-retention-analytics.git
+git clone https://github.com/manireddy4/customer-behavior-retention-analytics.git
 ```
 
 ### Navigate to Project Folder
